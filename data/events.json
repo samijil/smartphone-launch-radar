@@ -1,8 +1,8 @@
 {
   "$schema": "https://smartphone-launch-radar.local/schema/events-v1",
   "month": "2026-12",
-  "updatedAt": "2026-12-18T11:21:22.264Z",
-  "sourcesNote": "Mise à jour automatisée du 2026-12-18T11:21:22.264Z: 1 événement(s) confirmés officiellement et 0 événement(s) rapportés par des médias spécialisés fiables, avec niveau de confiance affiché. Photos, diffusion et liens commerciaux sont enrichis lorsqu'ils existent.",
+  "updatedAt": "2026-12-19T10:47:52.398Z",
+  "sourcesNote": "Mise à jour automatisée du 2026-12-19T10:47:52.398Z: 1 événement(s) confirmés officiellement et 0 événement(s) rapportés par des médias spécialisés fiables, avec niveau de confiance affiché. Photos, diffusion et liens commerciaux sont enrichis lorsqu'ils existent.",
   "events": [
     {
       "id": "apple-iphone-l-iphone-duo-ouvre-tout-un-monde-de-possibilites",
@@ -82,7 +82,7 @@
                   "announcements": [
                     {
                       "id": "apple-iphone-l-iphone-duo-ouvre-tout-un-monde-de-possibilites",
-                      "name": "L’iPhone Duo ouvre tout un monde de possibilités",
+                      "name": "iPhone Duo",
                       "brand": "Apple",
                       "date": "2026-12-09T00:00:00.000Z",
                       "timezone": "UTC",
@@ -96,28 +96,50 @@
                       "sourceUrl": "https://www.apple.com/fr/newsroom/topics/iphone/",
                       "collectedAt": "2026-12-16T01:14:08.914Z",
                       "requiresReview": false,
-                      "deviceModel": "iPhone Duo"
-                    },
-                    {
-                      "id": "apple-iphone-l-iphone-duo-arrive-dans-les-apple-store-du-monde-entier",
-                      "name": "L’iPhone Duo arrive dans les Apple Store du monde entier",
-                      "brand": "Apple",
-                      "date": "2026-12-09T00:00:00.000Z",
-                      "timezone": "UTC",
-                      "region": "GLOBAL",
-                      "status": "UPCOMING",
-                      "confidence": "OFFICIAL",
-                      "summary": "L’iPhone Duo arrive dans les Apple Store du monde entier - Apple (FR) Apple Store Mac iPad iPhone Watch Vision AirPods TV & Maison Divertissements Accessoires Assistance 0 + Newsroom Open Newsroom navigation Close Newsroom navigation Services Apple Apple Stories Rechercher Newsroom Fermer s’ouvre dans une nouvelle fenêtre PHOTOS 23 octobre 2026 L’iPhone Duo arrive dans les Apple Store du monde entier Télécharger l’image Deirdre O’Brien, John Ternus et des membres de l’équipe Apple accueillent des clients à Apple Domain NORTHSIDE. Le très attendu iPhone Duo a fait son arrivée dans les Apple Sto",
-                      "specifications": {},
-                      "image": "https://www.apple.com/newsroom/images/2026/10/iphone-duo-arrives-at-apple-store-locations-worldwide/tile/Apple-Domain-NORTHSIDE-Austin-iPhone-Duo-launch-moments-261023-lp.jpg.og.jpg?202610281759",
-                      "officialUrl": "https://www.apple.com/fr/newsroom/2026/10/iphone-duo-arrives-at-apple-store-locations-worldwide/",
-                      "sourceUrl": "https://www.apple.com/fr/newsroom/topics/iphone/",
-                      "collectedAt": "2026-12-16T01:14:07.850Z",
-                      "requiresReview": false,
-                      "deviceModel": "iPhone Duo"
+                      "deviceModel": "iPhone Duo",
+                      "groupKey": "iphone-duo",
+                      "announcements": [
+                        {
+                          "id": "apple-iphone-l-iphone-duo-ouvre-tout-un-monde-de-possibilites",
+                          "name": "L’iPhone Duo ouvre tout un monde de possibilités",
+                          "brand": "Apple",
+                          "date": "2026-12-09T00:00:00.000Z",
+                          "timezone": "UTC",
+                          "region": "GLOBAL",
+                          "status": "UPCOMING",
+                          "confidence": "OFFICIAL",
+                          "summary": "L’iPhone Duo ouvre tout un monde de possibilités - Apple (FR) Apple Store Mac iPad iPhone Watch Vision AirPods TV & Maison Divertissements Accessoires Assistance 0 + Newsroom Open Newsroom navigation Close Newsroom navigation Services Apple Apple Stories Rechercher Newsroom Fermer s’ouvre dans une nouvelle fenêtre ACTUALITÉ 15 octobre 2026 L’iPhone Duo ouvre tout un monde de possibilités Les précommandes débuteront le vendredi 16 octobre À compter de ce vendredi, les clients pourront précommander l’iPhone Duo, qui se distingue par son design pliable, ainsi que de nouveaux accessoires élégants.",
+                          "specifications": {},
+                          "image": "https://www.apple.com/newsroom/images/2026/10/open-up-to-new-possibilities-with-iphone-duo/tile/Apple-iPhone-Duo-hero-lp.jpg.og.jpg?202610281756",
+                          "officialUrl": "https://www.apple.com/fr/newsroom/2026/10/open-up-to-new-possibilities-with-iphone-duo/",
+                          "sourceUrl": "https://www.apple.com/fr/newsroom/topics/iphone/",
+                          "collectedAt": "2026-12-16T01:14:08.914Z",
+                          "requiresReview": false,
+                          "deviceModel": "iPhone Duo"
+                        },
+                        {
+                          "id": "apple-iphone-l-iphone-duo-arrive-dans-les-apple-store-du-monde-entier",
+                          "name": "L’iPhone Duo arrive dans les Apple Store du monde entier",
+                          "brand": "Apple",
+                          "date": "2026-12-09T00:00:00.000Z",
+                          "timezone": "UTC",
+                          "region": "GLOBAL",
+                          "status": "UPCOMING",
+                          "confidence": "OFFICIAL",
+                          "summary": "L’iPhone Duo arrive dans les Apple Store du monde entier - Apple (FR) Apple Store Mac iPad iPhone Watch Vision AirPods TV & Maison Divertissements Accessoires Assistance 0 + Newsroom Open Newsroom navigation Close Newsroom navigation Services Apple Apple Stories Rechercher Newsroom Fermer s’ouvre dans une nouvelle fenêtre PHOTOS 23 octobre 2026 L’iPhone Duo arrive dans les Apple Store du monde entier Télécharger l’image Deirdre O’Brien, John Ternus et des membres de l’équipe Apple accueillent des clients à Apple Domain NORTHSIDE. Le très attendu iPhone Duo a fait son arrivée dans les Apple Sto",
+                          "specifications": {},
+                          "image": "https://www.apple.com/newsroom/images/2026/10/iphone-duo-arrives-at-apple-store-locations-worldwide/tile/Apple-Domain-NORTHSIDE-Austin-iPhone-Duo-launch-moments-261023-lp.jpg.og.jpg?202610281759",
+                          "officialUrl": "https://www.apple.com/fr/newsroom/2026/10/iphone-duo-arrives-at-apple-store-locations-worldwide/",
+                          "sourceUrl": "https://www.apple.com/fr/newsroom/topics/iphone/",
+                          "collectedAt": "2026-12-16T01:14:07.850Z",
+                          "requiresReview": false,
+                          "deviceModel": "iPhone Duo"
+                        }
+                      ],
+                      "announcementCount": 2
                     }
                   ],
-                  "announcementCount": 2
+                  "announcementCount": 1
                 }
               ],
               "announcementCount": 1
